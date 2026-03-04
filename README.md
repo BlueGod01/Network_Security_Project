@@ -4,7 +4,7 @@ This project is an end-to-end Machine Learning pipeline designed to classify phi
 
 ## Tech Stack Used
 
-- **Programming Language**: Python 3.10
+- **Programming Language**: Python 3.11
 - **Web Framework**: FastAPI, Uvicorn
 - **Machine Learning**: Scikit-Learn, Pandas, Numpy
 - **ML Experiment Tracking**: MLflow, DagsHub
