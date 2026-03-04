@@ -1,0 +1,6 @@
+github_secrets_schema:
+  AWS_ACCESS_KEY_ID: "Your AWS Access Key ID"
+  AWS_SECRET_ACCESS_KEY: "Your AWS Secret Access Key"
+  AWS_REGION: "us-east-1 (or your preferred region)"
+  AWS_ECR_LOGIN_URI: "Format: <aws_account_id>.dkr.ecr.<region>.amazonaws.com/<repository_name>"
+  ECR_REPOSITORY_NAME: "networkssecurity (or your repository name)"
